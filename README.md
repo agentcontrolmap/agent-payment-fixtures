@@ -6,6 +6,9 @@ Not an audit, not a scanner. Each case says what it shows and what it does NOT s
 
 ## Cases
 
+### x402-pr4094-concurrent
+Two identical paid calls overlap, with and without x402 PR #4094 (hold the signed payment per purchase). Real `@x402/express` server, mock facilitator that rejects a reused nonce. Run: see `x402-pr4094-concurrent/README.md`.
+
 ### x402-settle-outcomes
 What does a resource server built on the real `@x402/express` 2.33.0 answer when settlement does not cleanly succeed, and what does the real `@x402/fetch` buyer do next? The facilitator is a local mock; server and client are the real SDK.
 
