@@ -1,0 +1,12 @@
+{
+  "name": "x402-settle-outcomes",
+  "private": true,
+  "type": "module",
+  "scripts": { "probe": "node probe.mjs" },
+  "dependencies": {
+    "@x402/core": "2.33.0",
+    "@x402/evm": "2.33.0",
+    "@x402/express": "2.33.0",
+    "express": "^5.0.0"
+  }
+}
